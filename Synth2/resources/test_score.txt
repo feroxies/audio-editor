@@ -1,0 +1,7 @@
+C4 qn
+D4 qn
+E4 hn
+rest qn
+F4 dotted en
+G4 triplet qn
+A4 doubleDotted hn
